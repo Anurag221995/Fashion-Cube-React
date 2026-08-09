@@ -22,8 +22,3 @@ front-end: Reactjs, Redux, Axios, Sass, react-bootstrap
 - Recommended products
 - Cart
 - Login / Register
-
-# ScreenShot
-
-<img src="screen/screen1.png">
-<img src="screen/screen2.png">
